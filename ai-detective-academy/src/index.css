@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+
+body {
+  @apply bg-cream text-navy font-body antialiased;
+}
+
+.comic-border {
+  @apply border-[3px] border-navy;
+}
+
+.comic-panel {
+  @apply comic-border bg-cream shadow-comic rounded-xl;
+}
+
+.sticky-note {
+  @apply bg-gold/90 comic-border shadow-comicSm rotate-[-2deg] font-hand;
+}
+
+.btn-primary {
+  @apply inline-flex items-center gap-2 bg-redAccent text-cream font-display tracking-wide px-6 py-3 rounded-lg comic-border shadow-comic hover:-translate-y-0.5 hover:shadow-none active:translate-y-0 transition-all duration-150;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center gap-2 bg-teal text-cream font-display tracking-wide px-6 py-3 rounded-lg comic-border shadow-comic hover:-translate-y-0.5 hover:shadow-none active:translate-y-0 transition-all duration-150;
+}
+
+.btn-gold {
+  @apply inline-flex items-center gap-2 bg-gold text-navy font-display tracking-wide px-6 py-3 rounded-lg comic-border shadow-comic hover:-translate-y-0.5 hover:shadow-none active:translate-y-0 transition-all duration-150;
+}
+
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #F8F4E3; }
+::-webkit-scrollbar-thumb { background: #14213D; border-radius: 8px; }
