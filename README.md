@@ -1,65 +1,193 @@
-# 🔍 AI Detective Academy
+# 🕵️ AI Detective Academy
 
-**Become a Digital Detective.** A gamified web app that trains young people (12–24) to Detect, Investigate, and Judge digital content — including AI-generated misinformation — through detective-style case files instead of lectures.
+> Training the Next Generation of Digital Detectives.
 
-Built as an MVP for the **UNESCO Youth Hackathon**.
+AI Detective Academy is a gamified web application built for the **UNESCO Youth Hackathon 2026**. It empowers young people to identify misinformation, critically evaluate digital content, and navigate the age of AI-generated information through interactive detective missions.
 
-> This is a hackathon prototype. It is intentionally demo-quality, not production-hardened: all case content, badges, and the leaderboard are mock data, and user progress is saved to your browser's `localStorage` instead of a live database. See [`FIREBASE_SCHEMA.md`](./FIREBASE_SCHEMA.md) for the production migration path.
+---
 
-## The D.I.G. Framework™
+## 🌍 Problem
 
-Every case walks the player through three steps instead of just handing them a "true/false" answer:
+The rise of AI-generated content, deepfakes, manipulated media, and misinformation has made it increasingly difficult for young people to distinguish fact from fiction.
 
-- **D — Detect.** Spot the clues. Does the content trigger strong emotion? Is the source unknown? Does it sound sensational?
-- **I — Investigate.** Gather evidence: source credibility, related coverage, reverse-image checks, an AI assistant ("Detective Nova"), and publication dates.
-- **G — Judge.** Submit a verdict — Trustworthy, Misleading, False, or Need More Evidence — with written reasoning. Score reflects reasoning quality, not just the final answer.
+Traditional media literacy education is often theoretical and fails to engage digital-native learners.
 
-## Features
+AI Detective Academy transforms media literacy into an engaging detective adventure.
 
-- 5 fully written detective cases spanning health misinformation, AI-generated images, phishing scams, manipulated video, and misleading science headlines
-- XP, levels, streaks, badges, and a leaderboard
-- **Detective Nova** — a persistent AI-assistant side panel that nudges players with Socratic hints, never the answer
-- Comic-book detective visual identity: navy/cream/gold/teal/red palette, evidence-wall and sticky-note motifs
-- Guest mode — no account required to try a case
-- Fully responsive, built with Framer Motion micro-interactions and a confetti celebration on the results screen
+---
 
-## Tech stack
+## 🎯 Our Solution
 
-React 18 + TypeScript + Vite · Tailwind CSS · React Router · Framer Motion · Firebase (Auth/Firestore/Storage, optional) · lucide-react · canvas-confetti
+The platform follows the **D.I.G. Framework**:
 
-## Quick start
+### 🔍 Detect
+Identify suspicious clues and red flags.
+
+### 🧩 Investigate
+Gather evidence, verify sources, and analyze information.
+
+### ⚖️ Judge
+Make an informed decision and explain your reasoning.
+
+Instead of telling users *what to think*, AI Detective Academy teaches them **how to think critically**.
+
+---
+
+## ✨ Features
+
+- 🎮 Gamified detective missions
+- 🤖 AI-powered investigation assistant
+- 🏆 XP, badges, and leaderboard
+- 📱 Responsive web application
+- 🧠 Interactive learning experience
+- 🌎 Designed for youth and educators
+- 📚 Media & Information Literacy (MIL) focused
+
+---
+
+# 🚀 Getting Started
+
+## 1. Clone the repository
+
+```bash
+git clone https://github.com/tannu610/unesco-ai-detective-academy.git
+```
+
+## 2. Navigate to the project
+
+If the React project is inside the `ai-detective-academy` folder:
+
+```bash
+cd unesco-ai-detective-academy
+cd ai-detective-academy
+```
+
+> If the project is later moved to the repository root, simply use:
+
+```bash
+cd unesco-ai-detective-academy
+```
+
+---
+
+## 3. Install dependencies
 
 ```bash
 npm install
+```
+
+---
+
+## 4. Start the development server
+
+```bash
 npm run dev
 ```
 
-Then open the printed local URL. No Firebase project or `.env` file is required — the app runs entirely on mock data out of the box. See [`SETUP.md`](./SETUP.md) for full setup instructions and how to connect real Firebase later.
+---
 
-## Project docs
+## 5. Open in browser
 
-- [`SETUP.md`](./SETUP.md) — install, run, build, and optional Firebase setup
-- [`ARCHITECTURE.md`](./ARCHITECTURE.md) — system diagram, case-flow state diagram, component hierarchy, folder structure
-- [`FIREBASE_SCHEMA.md`](./FIREBASE_SCHEMA.md) — target Firestore/Auth/Storage schema and mock-to-real migration steps
+Vite will display something similar to:
 
-## Design system
+```
+Local: http://localhost:5173
+```
 
-| Token | Value |
-|---|---|
-| Navy | `#14213D` |
-| Cream | `#F8F4E3` |
-| Golden Yellow | `#FCA311` |
-| Red Accent | `#D62828` |
-| Teal Accent | `#2A9D8F` |
-| Display type | Bangers / Archivo Black |
-| Body type | Space Grotesk |
-| Mono/data type | JetBrains Mono |
-| Handwritten accents | Kalam |
+Open the URL in your browser.
 
-## Roadmap beyond the MVP
+---
 
-- Real Firebase backend (schema already specified)
-- Educator/NGO dashboard to assign cases to a class or youth group
-- Printable board-game / workshop toolkit companion (as shown in the pitch deck)
-- Youth Ambassador Program tooling
-- More cases, localized into additional languages
+# 🛠 Tech Stack
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Firebase (planned)
+- Framer Motion
+- React Router
+- LocalStorage Mock API (MVP)
+
+---
+
+# 📁 Project Structure
+
+```
+ai-detective-academy/
+│
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── context/
+│   ├── firebase/
+│   ├── data/
+│   └── types/
+│
+├── public/
+├── package.json
+└── README.md
+```
+
+---
+
+# 🤝 Contributing
+
+1. Pull the latest changes
+
+```bash
+git pull origin main
+```
+
+2. Create a new branch
+
+```bash
+git checkout -b feature/your-feature-name
+```
+
+3. Make your changes
+
+4. Commit
+
+```bash
+git add .
+git commit -m "Describe your changes"
+```
+
+5. Push
+
+```bash
+git push origin feature/your-feature-name
+```
+
+6. Open a Pull Request on GitHub.
+
+---
+
+# 👥 Team Workflow
+
+Before starting work:
+
+```bash
+git pull origin main
+```
+
+After completing your work:
+
+```bash
+git add .
+git commit -m "Your commit message"
+git push origin main
+```
+
+---
+
+# 📌 Project Status
+
+🚧 MVP under development for **UNESCO Youth Hackathon 2026**
+
+---
+
+# 📄 License
+
+This project is created for educational and hackathon purposes.
